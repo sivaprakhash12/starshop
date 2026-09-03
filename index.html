@@ -781,11 +781,13 @@ document.getElementById('searchBtn').onclick = ()=>{
       addToCart(p);
       showNotification(`${p.name} added to cart!`);
     };
-    el.querySelector('.buy').onclick = ()=> {
-      CART = [];          
-      addToCart(p);       
-      openCart();         
-    };
+  el.querySelector('.buy').onclick = ()=> {
+  CART = [];
+  addToCart(p);
+  updateCartBadge();
+  renderCart();
+  openPaymentModal();
+};
     
     row.appendChild(el);
   });
