@@ -718,11 +718,11 @@ function renderProducts(cat="all"){
     };
 
     // Buy Now → clears cart, adds only this product
-    el.querySelector('.buy').onclick = ()=> {
-      CART = [];          
-      addToCart(p);       
-      openCart();         
-    };
+ el.querySelector('.buy').onclick = function() {
+  CART = [];
+  addToCart(p);
+  openCart();
+};
 
     row.appendChild(el);
   });
